@@ -1,0 +1,991 @@
+{
+ "title": "Kintsugi",
+ "fps": 30,
+ "frames": 1128,
+ "size": [
+  1920,
+  1080
+ ],
+ "song": "../../shared/body-rock-party.wav",
+ "sources": {
+  "R1": "../../../../shared/footage-root/contest-fresh-20261202/toji-inputs/footage/yQlL70K_Aq8.mp4",
+  "R2": "../../../../shared/footage-root/contest-fresh-20261202/toji-inputs/footage/qlMdC9k3180.mp4",
+  "PU": "../../../../shared/footage-root/contest-fresh-20261202/toji-inputs/footage/6KJGEUZcsAw.mp4"
+ },
+ "notes": "Shots: f0/f1 are output frames [f0,f1). time = list of [output_seconds, source_seconds] keys, linear between keys (a ramp is just more keys). cam = list of [output_seconds, zoom, cx, cy, rot_deg] keys with smoothstep easing; cx, cy are the source point kept at frame centre (0..1). grade = look name; gk = list of [output_seconds, amount] keys for the shot's look strength. cap_y = caption centre height (0..1) for this shot; cap_x optional.",
+ "shots": [
+  {
+   "id": "hook",
+   "src": "R1",
+   "f0": 0,
+   "f1": 75,
+   "time": [
+    [
+     0,
+     17.45
+    ],
+    [
+     2.5,
+     18.82
+    ]
+   ],
+   "cam": [
+    [
+     0.0,
+     1.16,
+     0.5,
+     0.46,
+     -2.0
+    ],
+    [
+     0.85,
+     1.1,
+     0.52,
+     0.45,
+     0.0
+    ],
+    [
+     2.5,
+     1.18,
+     0.55,
+     0.42,
+     1.0
+    ]
+   ],
+   "grade": "infinity",
+   "cap_y": 0.8,
+   "why": "Gojo reaches at the lens: confident, untouchable. Frame 0 reads."
+  },
+  {
+   "id": "grin",
+   "src": "R1",
+   "f0": 75,
+   "f1": 136,
+   "time": [
+    [
+     2.5,
+     10.6
+    ],
+    [
+     4.533,
+     12.62
+    ]
+   ],
+   "cam": [
+    [
+     2.5,
+     1.05,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     4.533,
+     1.14,
+     0.52,
+     0.47,
+     -1.5
+    ]
+   ],
+   "grade": "infinity",
+   "gk": [
+    [
+     2.5,
+     0.6
+    ],
+    [
+     4.5,
+     0.2
+    ]
+   ],
+   "cap_y": 0.84,
+   "why": "Toji arrives grinning. The cold look starts to drain."
+  },
+  {
+   "id": "eyes",
+   "src": "R1",
+   "f0": 136,
+   "f1": 182,
+   "time": [
+    [
+     4.533,
+     36.05
+    ],
+    [
+     6.067,
+     37.5
+    ]
+   ],
+   "cam": [
+    [
+     4.533,
+     1.2,
+     0.5,
+     0.52,
+     0.0
+    ],
+    [
+     6.067,
+     1.08,
+     0.5,
+     0.52,
+     0.0
+    ]
+   ],
+   "grade": "infinity",
+   "cap_y": 0.86,
+   "why": "Six Eyes track him. Pull-out on the second body rock."
+  },
+  {
+   "id": "spot",
+   "src": "R1",
+   "f0": 182,
+   "f1": 234,
+   "time": [
+    [
+     6.067,
+     90.4
+    ],
+    [
+     7.8,
+     92.15
+    ]
+   ],
+   "cam": [
+    [
+     6.067,
+     1.06,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     7.8,
+     1.22,
+     0.56,
+     0.48,
+     0.0
+    ]
+   ],
+   "grade": "infinity",
+   "gk": [
+    [
+     6.067,
+     0.35
+    ],
+    [
+     7.8,
+     0.0
+    ]
+   ],
+   "cap_y": 0.86,
+   "why": "Toji spots the opening. Slow push into his eye."
+  },
+  {
+   "id": "stab",
+   "src": "R1",
+   "f0": 234,
+   "f1": 272,
+   "time": [
+    [
+     7.8,
+     95.2
+    ],
+    [
+     9.067,
+     96.4
+    ]
+   ],
+   "cam": [
+    [
+     7.8,
+     1.12,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     9.067,
+     1.04,
+     0.5,
+     0.5,
+     0.0
+    ]
+   ],
+   "grade": "control",
+   "gk": [
+    [
+     7.8,
+     0.4
+    ],
+    [
+     8.4,
+     1.0
+    ]
+   ],
+   "cap_y": 0.8,
+   "why": "The blade goes through Infinity. The seam is drawn along it on TAKE."
+  },
+  {
+   "id": "slash",
+   "src": "R1",
+   "f0": 272,
+   "f1": 334,
+   "time": [
+    [
+     9.067,
+     100.16
+    ],
+    [
+     11.133,
+     101.24
+    ]
+   ],
+   "cam": [
+    [
+     9.067,
+     1.06,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     11.133,
+     1.16,
+     0.5,
+     0.55,
+     3.0
+    ]
+   ],
+   "grade": "control",
+   "cap_y": 0.78,
+   "why": "BOW: Gojo is cut down. Red is the only colour left."
+  },
+  {
+   "id": "stand",
+   "src": "R1",
+   "f0": 334,
+   "f1": 424,
+   "time": [
+    [
+     11.133,
+     110.8
+    ],
+    [
+     14.133,
+     113.1
+    ]
+   ],
+   "cam": [
+    [
+     11.133,
+     1.22,
+     0.5,
+     0.42,
+     0.0
+    ],
+    [
+     14.133,
+     1.06,
+     0.5,
+     0.45,
+     0.0
+    ]
+   ],
+   "grade": "control",
+   "gk": [
+    [
+     11.133,
+     0.7
+    ],
+    [
+     13.05,
+     0.7
+    ],
+    [
+     13.15,
+     1.0
+    ]
+   ],
+   "cap_y": 0.82,
+   "why": "Toji in control, standing in the wreck. Slow reveal pull-out. Colour drains further on NOW."
+  },
+  {
+   "id": "down",
+   "src": "R1",
+   "f0": 424,
+   "f1": 485,
+   "time": [
+    [
+     14.133,
+     113.36
+    ],
+    [
+     16.167,
+     115.15
+    ]
+   ],
+   "cam": [
+    [
+     14.133,
+     1.08,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     16.167,
+     1.2,
+     0.48,
+     0.45,
+     -2.0
+    ]
+   ],
+   "grade": "control",
+   "cap_y": 0.82,
+   "why": "Gojo lies still. The seam dims."
+  },
+  {
+   "id": "heal",
+   "src": "R2",
+   "f0": 485,
+   "f1": 531,
+   "time": [
+    [
+     16.167,
+     15.95
+    ],
+    [
+     17.7,
+     17.62
+    ]
+   ],
+   "cam": [
+    [
+     16.167,
+     1.08,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     17.7,
+     1.24,
+     0.5,
+     0.5,
+     0.0
+    ]
+   ],
+   "grade": "heal",
+   "cap_y": 0.82,
+   "why": "The red hand: he heals himself. The seam heats up."
+  },
+  {
+   "id": "party",
+   "src": "R2",
+   "f0": 531,
+   "f1": 607,
+   "time": [
+    [
+     17.7,
+     17.86
+    ],
+    [
+     20.233,
+     19.95
+    ]
+   ],
+   "cam": [
+    [
+     17.7,
+     1.24,
+     0.5,
+     0.42,
+     0.0
+    ],
+    [
+     17.95,
+     1.1,
+     0.5,
+     0.42,
+     0.0
+    ],
+    [
+     20.233,
+     1.06,
+     0.5,
+     0.42,
+     0.0
+    ]
+   ],
+   "grade": "gold",
+   "cap_y": 0.83,
+   "why": "PARTY: Gojo laughs, back from the dead. Gold pours into the seam."
+  },
+  {
+   "id": "honored",
+   "src": "R2",
+   "f0": 607,
+   "f1": 683,
+   "time": [
+    [
+     20.233,
+     67.85
+    ],
+    [
+     22.767,
+     70.4
+    ]
+   ],
+   "cam": [
+    [
+     20.233,
+     1.02,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     22.767,
+     1.18,
+     0.5,
+     0.4,
+     0.0
+    ]
+   ],
+   "grade": "gold",
+   "cap_y": 0.86,
+   "why": "Arms open between the pillars. Long hold, slow push in."
+  },
+  {
+   "id": "eyeopen",
+   "src": "R2",
+   "f0": 683,
+   "f1": 744,
+   "time": [
+    [
+     22.767,
+     86.35
+    ],
+    [
+     24.8,
+     88.38
+    ]
+   ],
+   "cam": [
+    [
+     22.767,
+     1.3,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     23.05,
+     1.08,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     24.8,
+     1.12,
+     0.5,
+     0.5,
+     0.0
+    ]
+   ],
+   "grade": "gold",
+   "cap_y": 0.86,
+   "why": "The drop: the eye opens.",
+   "gk": [
+    [
+     22.767,
+     0.5
+    ],
+    [
+     24.8,
+     0.7
+    ]
+   ]
+  },
+  {
+   "id": "chain",
+   "src": "R2",
+   "f0": 744,
+   "f1": 805,
+   "time": [
+    [
+     24.8,
+     89.05
+    ],
+    [
+     26.833,
+     91.4
+    ]
+   ],
+   "cam": [
+    [
+     24.8,
+     1.1,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     26.833,
+     1.18,
+     0.5,
+     0.48,
+     0.0
+    ]
+   ],
+   "grade": "gold",
+   "gk": [
+    [
+     24.8,
+     0.8
+    ],
+    [
+     26.8,
+     0.8
+    ]
+   ],
+   "cap_y": 0.86,
+   "why": "Toji's last attack with the chain."
+  },
+  {
+   "id": "charge",
+   "src": "PU",
+   "f0": 805,
+   "f1": 881,
+   "time": [
+    [
+     26.833,
+     55.2
+    ],
+    [
+     29.367,
+     57.74
+    ]
+   ],
+   "cam": [
+    [
+     26.833,
+     1.06,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     29.367,
+     1.22,
+     0.45,
+     0.55,
+     0.0
+    ]
+   ],
+   "grade": "violet",
+   "cap_y": 0.86,
+   "why": "Purple at the fingertip. The seam turns violet."
+  },
+  {
+   "id": "travel",
+   "src": "PU",
+   "f0": 881,
+   "f1": 942,
+   "time": [
+    [
+     29.367,
+     62.05
+    ],
+    [
+     31.4,
+     63.4
+    ]
+   ],
+   "cam": [
+    [
+     29.367,
+     1.1,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     31.4,
+     1.3,
+     0.5,
+     0.5,
+     0.0
+    ]
+   ],
+   "grade": "violet",
+   "cap_y": 0.5,
+   "why": "Purple travels."
+  },
+  {
+   "id": "impact",
+   "src": "PU",
+   "f0": 942,
+   "f1": 988,
+   "time": [
+    [
+     31.4,
+     65.58
+    ],
+    [
+     32.39,
+     66.12
+    ],
+    [
+     32.933,
+     66.62
+    ]
+   ],
+   "cam": [
+    [
+     31.4,
+     1.04,
+     0.5,
+     0.45,
+     0
+    ],
+    [
+     32.39,
+     1.14,
+     0.5,
+     0.45,
+     0
+    ],
+    [
+     32.933,
+     1.26,
+     0.5,
+     0.45,
+     0
+    ]
+   ],
+   "grade": "violet",
+   "cap_y": 0.74,
+   "why": "Toji's face in the Purple light, readable until the hit; on 32.39 the seam tears the frame open.",
+   "cap_x": 0.2
+  },
+  {
+   "id": "wound",
+   "src": "R2",
+   "f0": 988,
+   "f1": 1051,
+   "time": [
+    [
+     32.933,
+     109.15
+    ],
+    [
+     35.033,
+     111.22
+    ]
+   ],
+   "cam": [
+    [
+     32.933,
+     1.16,
+     0.45,
+     0.4,
+     0.0
+    ],
+    [
+     35.033,
+     1.03,
+     0.45,
+     0.45,
+     0.0
+    ]
+   ],
+   "grade": "after",
+   "cap_y": 0.86,
+   "why": "The consequence: Toji's side is gone, the wall behind him blown out.",
+   "gamma": 1.3
+  },
+  {
+   "id": "sunset",
+   "src": "R2",
+   "f0": 1051,
+   "f1": 1128,
+   "time": [
+    [
+     35.033,
+     126.4
+    ],
+    [
+     37.6,
+     128.97
+    ]
+   ],
+   "cam": [
+    [
+     35.033,
+     1.04,
+     0.5,
+     0.5,
+     0.0
+    ],
+    [
+     37.6,
+     1.12,
+     0.58,
+     0.45,
+     0.0
+    ]
+   ],
+   "grade": "after",
+   "cap_x": 0.3,
+   "cap_y": 0.55,
+   "why": "Gojo at sunset. The seam is gone: healed."
+  }
+ ],
+ "captions": [
+  {
+   "w": "BODY",
+   "t0": 0.133,
+   "t1": 0.867
+  },
+  {
+   "w": "ROCK",
+   "t0": 0.867,
+   "t1": 1.9
+  },
+  {
+   "w": "BODY",
+   "t0": 4.533,
+   "t1": 4.867
+  },
+  {
+   "w": "ROCK",
+   "t0": 4.867,
+   "t1": 6.0
+  },
+  {
+   "w": "TAKE",
+   "t0": 7.8,
+   "t1": 8.767
+  },
+  {
+   "w": "A",
+   "t0": 8.8,
+   "t1": 9.05
+  },
+  {
+   "w": "BOW",
+   "t0": 9.067,
+   "t1": 10.2,
+   "move": "bow"
+  },
+  {
+   "w": "HOTTEST",
+   "t0": 12.167,
+   "t1": 12.567
+  },
+  {
+   "w": "TICKET",
+   "t0": 12.567,
+   "t1": 13.067
+  },
+  {
+   "w": "NOW",
+   "t0": 13.067,
+   "t1": 14.0
+  },
+  {
+   "w": "PARTY",
+   "t0": 17.633,
+   "t1": 19.2,
+   "move": "bounce",
+   "fill": "gold"
+  },
+  {
+   "w": "TONIGHT",
+   "t0": 20.0,
+   "t1": 20.767
+  },
+  {
+   "w": "WORLD",
+   "t0": 26.8,
+   "t1": 27.6
+  },
+  {
+   "w": "YOUNG",
+   "t0": 27.6,
+   "t1": 28.2
+  },
+  {
+   "w": "TONIGHT",
+   "t0": 28.2,
+   "t1": 28.867
+  },
+  {
+   "w": "COMING",
+   "t0": 29.367,
+   "t1": 29.667
+  },
+  {
+   "w": "FOR",
+   "t0": 29.667,
+   "t1": 30.1
+  },
+  {
+   "w": "YOU",
+   "t0": 30.1,
+   "t1": 30.567
+  },
+  {
+   "w": "COMING",
+   "t0": 30.833,
+   "t1": 31.167
+  },
+  {
+   "w": "FOR",
+   "t0": 31.167,
+   "t1": 31.633
+  },
+  {
+   "w": "YOU",
+   "t0": 31.633,
+   "t1": 32.367,
+   "move": "shake"
+  },
+  {
+   "w": "NEED",
+   "t0": 36.467,
+   "t1": 37.6
+  }
+ ],
+ "seam": {
+  "seed": 7,
+  "p0": [
+   0.63,
+   -0.04
+  ],
+  "p1": [
+   0.37,
+   1.04
+  ],
+  "keys": [
+   {
+    "t": 7.8,
+    "state": "draw",
+    "until": 8.1
+   },
+   {
+    "t": 8.1,
+    "state": "red"
+   },
+   {
+    "t": 14.133,
+    "state": "dim"
+   },
+   {
+    "t": 16.167,
+    "state": "heat"
+   },
+   {
+    "t": 17.7,
+    "state": "gold"
+   },
+   {
+    "t": 26.833,
+    "state": "violet"
+   },
+   {
+    "t": 32.39,
+    "state": "split",
+    "until": 32.933
+   },
+   {
+    "t": 32.933,
+    "state": "none"
+   },
+   {
+    "t": 36.467,
+    "state": "ghost",
+    "until": 37.6
+   }
+  ]
+ },
+ "hits": [
+  {
+   "t": 0.0,
+   "kind": "none"
+  },
+  {
+   "t": 0.867,
+   "kind": "bump",
+   "amt": 0.5
+  },
+  {
+   "t": 4.533,
+   "kind": "bump",
+   "amt": 0.6
+  },
+  {
+   "t": 4.867,
+   "kind": "bump",
+   "amt": 0.5
+  },
+  {
+   "t": 7.8,
+   "kind": "crack",
+   "amt": 1.0
+  },
+  {
+   "t": 9.067,
+   "kind": "redflash",
+   "amt": 0.8
+  },
+  {
+   "t": 13.067,
+   "kind": "bump",
+   "amt": 0.5
+  },
+  {
+   "t": 17.7,
+   "kind": "goldflash",
+   "amt": 1.0
+  },
+  {
+   "t": 20.233,
+   "kind": "bump",
+   "amt": 0.4
+  },
+  {
+   "t": 22.767,
+   "kind": "drop",
+   "amt": 1.0
+  },
+  {
+   "t": 24.8,
+   "kind": "bump",
+   "amt": 0.6
+  },
+  {
+   "t": 26.833,
+   "kind": "bump",
+   "amt": 0.5
+  },
+  {
+   "t": 29.367,
+   "kind": "violetflash",
+   "amt": 0.8
+  },
+  {
+   "t": 32.39,
+   "kind": "impact",
+   "amt": 1.0
+  },
+  {
+   "t": 32.933,
+   "kind": "whiteout",
+   "amt": 1.0
+  }
+ ]
+}
